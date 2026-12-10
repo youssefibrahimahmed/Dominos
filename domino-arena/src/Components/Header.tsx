@@ -1,6 +1,6 @@
 import Button from '@mui/material/Button';
 import logo from '../assets/Logo3.png'
-import { ArrowDownCircle, ChartNoAxesGanttIcon, Rotate3D, RotateCcw } from 'lucide-react';
+import {  RotateCcw } from 'lucide-react';
 import { useGameStore } from '../Store/gameStore';
 import { useState } from 'react';
 import { startGame } from '../services/gameApi';

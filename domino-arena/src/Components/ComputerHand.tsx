@@ -1,62 +1,8 @@
 import { Bot } from 'lucide-react';
 import DominoTiles from './DominoTiles';
-import type { Pip } from '../Types/game';
 import { useGameStore } from '../Store/gameStore';
 
-// interface Tile {
-//     left: Pip;
-//     right: Pip;
-//     seleted?: boolean;
-//     orientation?: 'vertical' | 'horizontal';
-//     faceDown?: boolean;
-// }
-
 const ComputerHand = () => {
-    // const tiles: Tile[] = [
-    //     {
-    //         left: 5,
-    //         right: 4,
-    //         orientation: 'vertical',
-    //         faceDown: true
-    //     },
-    //     {
-    //         left: 5,
-    //         right: 4,
-    //         orientation: 'vertical',
-    //         faceDown: true
-    //     },
-    //     {
-    //         left: 5,
-    //         right: 4,
-    //         orientation: 'vertical',
-    //         faceDown: true
-    //     },
-    //     {
-    //         left: 5,
-    //         right: 4,
-    //         orientation: 'vertical',
-    //         faceDown: true
-    //     },
-    //     {
-    //         left: 5,
-    //         right: 4,
-    //         orientation: 'vertical',
-    //         faceDown: true
-    //     },
-    //     {
-    //         left: 5,
-    //         right: 4,
-    //         orientation: 'vertical',
-    //         faceDown: true
-    //     },
-    //     {
-    //         left: 5,
-    //         right: 4,
-    //         orientation: 'vertical',
-    //         faceDown: true
-    //     },
-    // ]
-
     const computerCount = useGameStore(
         (state) => state.computerCount
     )

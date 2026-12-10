@@ -3,7 +3,6 @@ import DominoTiles from './DominoTiles';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { useGameStore } from '../Store/gameStore';
 import { playTile } from '../services/gameApi';
-import { playRandomSound } from '../Utils/sound';
 
 const Board = () => {
 

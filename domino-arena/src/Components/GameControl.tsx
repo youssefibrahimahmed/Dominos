@@ -1,7 +1,6 @@
 
 import { CheckCircle, Layers, Plus, RotateCcwClock, SkipForward, User } from 'lucide-react';
 import layers from '../assets/layers.svg'
-import React from 'react'
 import { Button } from '@mui/material';
 import { useGameStore } from '../Store/gameStore';
 import { drawTile, passTurn } from '../services/gameApi';
@@ -14,7 +13,7 @@ type GameControl = {
     canPass?: boolean;
 }
 
-const GameControl = ({ onDraw, onPass, canDraw, canPass }: GameControl) => {
+const GameControl = () => {
     const boneyardCount = useGameStore(
         (state) => state.boneyardCount
     )
