@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# React / Node.js
+node_modules/
+.vite/
+dist-ssr/
+*.local
+
+# Environment Variables
+.env.*
+!.env.example
+
+# Vercel
+.vercel/
