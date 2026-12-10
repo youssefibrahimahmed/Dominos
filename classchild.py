@@ -1,5 +1,5 @@
 
-
+from player import Player
 class HumanPlayer(Player):
 
     def __init__(self, name):
@@ -10,7 +10,6 @@ class HumanPlayer(Player):
             return None
 
         return self.hand[index]
-
 
 class ComputerPlayer(Player):
 

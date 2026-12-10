@@ -1,5 +1,5 @@
 import random
-from Tile import Tile
+from tile_class import Tile
 class DominoSet:
     def __init__(self):
         self.tiles = []
