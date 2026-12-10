@@ -1,4 +1,4 @@
-from tile import Tile
+from tile_class import Tile
 class Player:
 
     def __init__(self, name):
@@ -27,11 +27,3 @@ class Player:
                 return True
 
         return False
-player = Player("Ahmed")
-
-tile = Tile(3, 6)
-player.add_tile(tile)
-
-print(player.has_tiles())          # True
-print(player.has_valid_move(3, 5)) # True
-print(player.has_valid_move(1, 2)) # False
