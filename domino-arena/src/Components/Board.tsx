@@ -3,6 +3,7 @@ import DominoTiles from './DominoTiles';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { useGameStore } from '../Store/gameStore';
 import { playTile } from '../services/gameApi';
+import { playRandomSound } from '../Utils/sound';
 
 const Board = () => {
 
@@ -32,6 +33,9 @@ const Board = () => {
 
         try {
             const data = await playTile(selectedTileId, side)
+            if (data.board.length > board.length) {
+                playRandomSound();
+            }
             setGameState(data)
         } catch (error) {
             console.log(error);
